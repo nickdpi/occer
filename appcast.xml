@@ -3,6 +3,16 @@
     <channel>
         <title>Occer</title>
         <item>
+            <title>0.3.1</title>
+            <pubDate>Mon, 07 Dec 2026 09:16:06 -0600</pubDate>
+            <link>https://nickdpi.github.io/occer/</link>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/nickdpi/occer/releases/download/v0.3.1/Occer-0.3.1.zip" length="6892656" type="application/octet-stream" sparkle:edSignature="cMAB0DlwCNTpY/RharUBbZaEEA/ct3PqvhQA3Ulu4K+5BQzE1BlIvc3Y5oWsQOolQ7PLxfZocCklVzTjQ910AQ=="/>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Wed, 02 Dec 2026 15:01:19 -0600</pubDate>
             <link>https://nickdpi.github.io/occer/</link>
